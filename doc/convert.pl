@@ -2152,7 +2152,7 @@ if ($opt_t || $opt_u) {
      print STDERR 
            "Your version of TtH does not know many TeX commands.\n",
            "It is recommended that you upgrade to the latest version from\n",
-           " http://hutchinson.belmont.ma.us/tth/tth-noncom/download.html\n";
+           " http://silas.psfc.mit.edu/tth/tars/download.html\n";
      print TTHIN "\\def\\mid{ | }\\def\\lbrack{[}\\def\\rbrack{]}\n",
                  "\\def\\gets{\\leftarrow}\\def\\land{\\wedge}\n";
   }
